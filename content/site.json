@@ -1,0 +1,39 @@
+{
+  "name": "نیمچه مصنوعی",
+  "latinName": "Nemche Masnooei",
+  "tagline": "کمی انسان. کمی ماشین. کلی کنجکاوی.",
+  "description": "نیمچه مصنوعی؛ گفت‌وگوهای هادس دربارهٔ هنر، انیمیشن و هوش مصنوعی. یک برنامه برای دیدن در یوتیوب و شنیدن به شکل پادکست.",
+  "canonicalUrl": "https://ialirezaaa.github.io/podcast/",
+  "author": "Hades",
+  "language": "fa-IR",
+  "launchStatus": "prelaunch",
+  "mainSiteUrl": "https://ialirezaaa.github.io/fa/",
+  "blogUrl": "https://ialirezaaa.github.io/fa/blog/",
+  "instagramUrl": "https://www.instagram.com/hades.3rd/",
+  "youtubeUrl": null,
+  "spotifyUrl": null,
+  "applePodcastsUrl": null,
+  "castboxUrl": null,
+  "contactEmail": null,
+  "repositoryUrl": "https://github.com/iAlirezaaa/Podcast",
+  "categories": [
+    {
+      "id": "creativity",
+      "label": "انسان و خلاقیت"
+    },
+    {
+      "id": "animation",
+      "label": "سینما و انیمیشن"
+    },
+    {
+      "id": "tools",
+      "label": "ابزار و تجربه"
+    }
+  ],
+  "pocketCastsUrl": null,
+  "overcastUrl": null,
+  "podcastAddictUrl": null,
+  "antennaPodUrl": null,
+  "amazonMusicUrl": null,
+  "youtubeMusicUrl": null
+}
