@@ -1,0 +1,22 @@
+import path from 'node:path';
+import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const argument = process.argv[2];
+if (!argument) throw new Error('Usage: npm run sync:main -- /absolute/path/to/iAlirezaaa.github.io');
+const main = path.resolve(argument);
+const origin = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: main, encoding: 'utf8' }).trim();
+if (!/github\.com[/:]iAlirezaaa\/iAlirezaaa\.github\.io(?:\.git)?\/?$/i.test(origin)) throw new Error('Target must be the main iAlirezaaa.github.io repository.');
+await readFile(path.join(main, 'site/package.json'));
+execFileSync(process.execPath, ['scripts/build.mjs', '--base', '/podcast/'], { cwd: root, stdio: 'inherit' });
+execFileSync(process.execPath, ['scripts/check.mjs'], { cwd: root, stdio: 'inherit' });
+const target = path.join(main, 'site/public/podcast');
+await mkdir(path.dirname(target), { recursive: true });
+await rm(target, { recursive: true, force: true });
+await cp(path.join(root, 'dist'), target, { recursive: true });
+const commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
+const dirty = Boolean(execFileSync('git', ['status', '--porcelain'], { cwd: root, encoding: 'utf8' }).trim());
+await writeFile(path.join(target, 'source-provenance.json'), JSON.stringify({ repository: 'https://github.com/iAlirezaaa/Podcast', commit, sourceHasUncommittedChanges: dirty, base: '/podcast/', note: 'Generated snapshot; edit the Podcast repository, then run its sync:main script.' }, null, 2));
+console.log(`Copied verified Podcast output to ${target}. Review, commit and publish the main repository through its existing workflow.`);

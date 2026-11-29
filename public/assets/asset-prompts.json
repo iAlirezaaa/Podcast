@@ -1,0 +1,52 @@
+{
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-29",
+  "notes": "Selected production imagery for the independent Nemche Masnooei podcast. Existing Hades logo was not edited. The definitive logo is nemche-mark-dark, a clean opaque charcoal-backed mark. Failed transparent variants were rejected and moved out of the repository. PNG originals are preserved; WebP versions are compressed derivatives. The generated cover original is 1254 square at docs/source-art/nemche-cover-original.png; the public cover is a standard noncreative Lanczos production export at 1600 square, opaque RGB PNG, to meet podcast artwork size requirements. No new image detail was generated during resampling.",
+  "assets": [
+    {
+      "filename": "nemche-mark-dark.png",
+      "web": "nemche-mark-dark.webp",
+      "prompt": "Use case: logo-brand. A completely flat 2D logo of one abstract half-analogue-half-digital circular sound symbol, precisely centered on a perfectly flat solid charcoal #151517 square background. The left half of the circle is a solid warm bone #F1EDE5 semicircle. The right half consists of four separate flat solid vermilion #EF4B32 vertical equalizer bars, their bottom endpoints collectively following a circular arc and their top endpoints stepped to different heights. At least 30-pixel wide clean charcoal gaps between every red bar. All shapes visually fit in one compact circular silhouette. Generous background margin. Ultra-clean mathematically precise vector graphic finish, absolutely flat color fills, polished Swiss music label logo quality, no gradients, no textures, no paint, no hand-drawn edges, no jagged edges, no transparency, no shadow, no outline, no text, no letters, no mockup, no other graphic elements. This is a new independent podcast emblem, not an existing brand. Render as a sharp flat graphic, not as an object.",
+      "status": "selected",
+      "role": "definitive production logo",
+      "background": "opaque charcoal"
+    },
+    {
+      "filename": "nemche-hero.png",
+      "web": "nemche-hero.webp",
+      "prompt": "Use case: stylized-concept. Asset type: premium editorial horizontal 3:2 hero image for Persian art, animation and AI podcast and YouTube show. A single imaginary anonymous youthful classical sculptural head and upper bust, wearing beautifully restrained matte-black over-ear headphones. The left half of the head is warm bone-colored matte ceramic with elegant angular carved planes, short stylized sculpted hair, calm thoughtful expression; the right half is made of solid vermilion #EF4B32 layered geometric slices, slightly offset to reveal its artificial structure, still clearly one coherent face and head. Not a famous person or recognizable existing statue. View close three-quarter angle facing slightly right, head and headphones complete with a little space above, graceful cropped shoulder pedestal below, subject centered. Museum-quality modern editorial art direction and sophisticated stylized sculptural rendering, restrained details, not a photoreal human and not a glossy toy. Background completely near-black charcoal #151517, broad clean negative space around the bust edges. Dramatic soft warm key light on bone planes, carefully controlled red rim light on the sliced red half, deep clean shadows, tactile matte finishes, crisp iconic silhouette. Colors restricted to warm bone #F1EDE5, vermilion #EF4B32, near black #151517. Horizontal landscape 3:2. No lettering, typography, captions, logo, watermark, decorative panels, neon, circuit boards, blue lights, glowing eyes, cables, sparks or smoke. One image, not a collage.",
+      "status": "selected"
+    },
+    {
+      "filename": "topic-human.png",
+      "web": "topic-human.webp",
+      "prompt": "Use case: stylized-concept. Asset type: editorial topic thumbnail artwork for the Persian podcast and YouTube show Nemche Masnooei, about art, animation and AI. Wide landscape 16:9 image. Premium independent art magazine art direction, elegantly restrained studio still life of sculptural objects, matte surfaces with angular planes, controlled soft cinematic lighting, near-black background #151517, only warm bone #F1EDE5, vermilion #EF4B32 and charcoal. Very clean composition, enough dark breathing space around objects, strong meaningful silhouettes at small size. Rich but subtle real material quality, not glossy or plastic. No text, no letters, no captions, no logos, no watermark, no neon, no glow, no circuit board, no extra visual noise. Subject: the beautifully sculpted warm-bone ceramic hand of a human extends from the lower left toward a vermilion articulated mechanical hand entering from the upper right. Both open hands reaching toward one another across a little space in the center, index fingertips almost meet. Each hand has five anatomically clear fingers; avoid tangled fingers. A quiet poetic conversation between human imagination and the machine, not an action scene. Only forearms and hands, no faces or complete people. Sophisticated clean sculptural imagery.",
+      "status": "selected"
+    },
+    {
+      "filename": "topic-animation.png",
+      "web": "topic-animation.webp",
+      "prompt": "Use case: stylized-concept. Asset type: editorial topic thumbnail artwork for the Persian podcast and YouTube show Nemche Masnooei, about art, animation and AI. Wide landscape 16:9 image. Premium independent art magazine art direction, elegantly restrained studio still life of sculptural objects, matte surfaces with angular planes, controlled soft cinematic lighting, near-black background #151517, only warm bone #F1EDE5, vermilion #EF4B32 and charcoal. Very clean composition, enough dark breathing space around objects, strong meaningful silhouettes at small size. Rich but subtle real material quality, not glossy or plastic. No text, no letters, no captions, no logos, no watermark, no neon, no glow, no circuit board, no extra visual noise. Subject: a handcrafted miniature angular paper theatre on a dark studio surface, with sculptural vermilion stage curtains drawn open, a tiny simple warm-bone paper actor silhouette at the center, and one elegant charcoal cinema camera on a small tripod in the foreground at the right. Slight three-quarter frontal view reveals the depth of layered theatrical scenery. Minimal precisely cut paper/cardboard planes, warm bone architectural stage frame, beautiful shapes, playfully intelligent independent animation studio feeling. One theatre diorama, not lots of disconnected props. Small scene framed with plenty of black air.",
+      "status": "selected"
+    },
+    {
+      "filename": "topic-tools.png",
+      "web": "topic-tools.webp",
+      "prompt": "Use case: stylized-concept. Asset type: editorial topic thumbnail artwork for the Persian podcast and YouTube show Nemche Masnooei, about art, animation and AI. Wide landscape 16:9 image. Premium independent art magazine art direction, elegantly restrained studio still life of sculptural objects, matte surfaces with angular planes, controlled soft cinematic lighting, near-black background #151517, only warm bone #F1EDE5, vermilion #EF4B32 and charcoal. Very clean composition, enough dark breathing space around objects, strong meaningful silhouettes at small size. Rich but subtle real material quality, not glossy or plastic. No text, no letters, no captions, no logos, no watermark, no neon, no glow, no circuit board, no extra visual noise. Subject: a single chunky vermilion creative machine on a near-black analogue editing desk, a beautifully designed tactile sculptural control console featuring one large warm-bone rotary dial, two small black sliders and four simple square buttons. Two sheets of clean warm-bone paper with abstract drawn geometric idea marks lie beside it with one charcoal pencil. A subtle coil of dark headphone cable visible at one edge. Three-quarter view, professional industrial design and artful still-life photography translated into clean sculptural rendering. Thoughtful material contrasts, matte red painted metal and bone dial. No brand names and no legible writing.",
+      "status": "selected"
+    },
+    {
+      "filename": "nemche-cover.png",
+      "web": "nemche-cover.webp",
+      "width": 1600,
+      "height": 1600,
+      "prompt": "Use case: ads-marketing / logo-brand. Input image is the exact independent podcast logo reference; reproduce the original half-circle/equalizer logo faithfully without changing geometry. Create a finished 2048×2048 square Persian podcast album / YouTube channel cover, at least 1600×1600 pixels. Flat near-black charcoal #151517 background, bold warm-bone #F1EDE5 and vermilion #EF4B32 graphic elements only. Premium editorial design, mature artistic and playful, minimal, strong deliberate hierarchy, beautiful ample margins, legible in a 200px square thumbnail. The referenced logo sits in upper third at a moderate scale. Below it is large, striking, beautifully aligned bold Persian type on EXACTLY TWO LINES: first line verbatim \"نیمچه\" in warm bone, second line verbatim \"مصنوعی\" in vermilion. Readable correctly connected Persian lettering, right-to-left, friendly robust contemporary Persian sans typography close to Mikhak, no calligraphy flourishes. Spelling is critical: first word letters ن ی م چ ه; second word م ص ن و ع ی. A tiny discreet centered bottom credit verbatim \"با هادس\" in warm bone. Do not render any other words or letters. Composition with optical balance and a strong unified centered typographic block. One restrained thin vermilion line may anchor the bottom margin. No photography, no statue, no face, no extra icons, no gradients, no textures, no decorative circuitry, no mockup, no shadows, no logo variations, no border. The final image is the cover artwork itself edge to edge, not a presentation of a cover.",
+      "status": "selected",
+      "mode": "opaque RGB",
+      "source": "docs/source-art/nemche-cover-original.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "export": "ImageMagick Lanczos noncreative resampling; content unchanged"
+    }
+  ]
+}

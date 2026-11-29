@@ -1,0 +1,28 @@
+name: Check podcast website
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test audio rules
+        run: npm test
+      - name: Build for main website
+        run: npm run build:main
+      - name: Check all pages, references and podcast feed
+        run: npm run check
+      - name: Preserve the reviewed website build
+        uses: actions/upload-artifact@v4
+        with:
+          name: nemche-masnooei-website
+          path: dist
+          retention-days: 14
