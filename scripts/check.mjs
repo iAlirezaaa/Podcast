@@ -17,7 +17,9 @@ async function walk(dir) {
   }
 }
 await walk(dist);
-assert.equal(htmlFiles.length, info.routes.length + 1, 'Build must contain only declared routes and 404 (no QA fixtures).');
+const declaredRoutes = [...info.routes, ...(info.nonIndexRoutes || ['404.html'])];
+const expectedFiles = declaredRoutes.map((route) => route.endsWith('.html') ? route : `${route}index.html`).sort();
+assert.deepEqual(htmlFiles.map((file) => path.relative(dist, file)).sort(), expectedFiles, 'Build must contain exactly its declared indexed and nonindexed pages (no QA fixtures).');
 for (const file of htmlFiles) {
   const html = await readFile(file, 'utf8');
   const relative = path.relative(dist, file);
@@ -25,6 +27,8 @@ for (const file of htmlFiles) {
   if ((html.match(/<h1[\s>]/g) || []).length !== 1) errors.push(`${relative}: expected one h1`);
   if (!html.includes('<link rel="canonical" href="https://')) errors.push(`${relative}: missing canonical URL`);
   if (!html.includes('<meta name="description"')) errors.push(`${relative}: missing description`);
+  const route = relative === 'index.html' ? '' : relative.replace(/index\.html$/, '');
+  if ((info.nonIndexRoutes || ['404.html']).includes(route) && !/<meta name="robots" content="noindex,follow">/.test(html)) errors.push(`${relative}: nonindex page lacks noindex metadata`);
   for (const match of html.matchAll(/\b(?:href|src|poster)="([^"]+)"/g)) {
     const reference = match[1].replaceAll('&amp;', '&');
     if (/^(?:https?:|mailto:|tel:|#)/.test(reference)) continue;
@@ -42,7 +46,7 @@ for (const file of htmlFiles) {
   }
   if (/data-youtube=""|href="#"/.test(html)) errors.push(`${relative}: empty media or link target`);
 }
-for (const file of ['app.js', 'media.js', 'theme.js']) execFileSync(process.execPath, ['--check', path.join(root, 'public/assets', file)]);
+for (const file of ['app.js', 'media.js', 'theme.js', 'content-model.js', 'editor.js']) execFileSync(process.execPath, ['--check', path.join(root, 'public/assets', file)]);
 const css = await readFile(path.join(root, 'public/assets/style.css'), 'utf8');
 assert.equal((css.match(/\{/g) || []).length, (css.match(/\}/g) || []).length, 'CSS braces must balance.');
 const feed = await readFile(path.join(dist, 'feed.xml'), 'utf8');
@@ -56,5 +60,8 @@ assert(cover[25] === 2 || cover[25] === 0, 'Podcast cover must have no alpha cha
 const sitemap = await readFile(path.join(dist, 'sitemap.xml'), 'utf8');
 assert.equal((sitemap.match(/<loc>/g) || []).length, info.routes.length);
 assert(!sitemap.includes('404.html'));
+assert(!sitemap.includes('/manage/'), 'Local content editor must not be indexed.');
+const follow = await readFile(path.join(dist, 'follow/index.html'), 'utf8');
+for (const label of ['Spotify', 'Apple Podcasts', 'Castbox', 'Pocket Casts', 'Overcast', 'Podcast Addict', 'AntennaPod', 'Amazon Music', 'YouTube Music']) assert(follow.includes(label), `Missing listening destination: ${label}`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(`Checked ${htmlFiles.length} HTML pages, local links/assets, JSON, RSS, ${width}×${height} opaque artwork, sitemap, CSS structure and JavaScript syntax.`);

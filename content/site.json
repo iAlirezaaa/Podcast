@@ -17,8 +17,23 @@
   "contactEmail": null,
   "repositoryUrl": "https://github.com/iAlirezaaa/Podcast",
   "categories": [
-    { "id": "creativity", "label": "انسان و خلاقیت" },
-    { "id": "animation", "label": "سینما و انیمیشن" },
-    { "id": "tools", "label": "ابزار و تجربه" }
-  ]
+    {
+      "id": "creativity",
+      "label": "انسان و خلاقیت"
+    },
+    {
+      "id": "animation",
+      "label": "سینما و انیمیشن"
+    },
+    {
+      "id": "tools",
+      "label": "ابزار و تجربه"
+    }
+  ],
+  "pocketCastsUrl": null,
+  "overcastUrl": null,
+  "podcastAddictUrl": null,
+  "antennaPodUrl": null,
+  "amazonMusicUrl": null,
+  "youtubeMusicUrl": null
 }

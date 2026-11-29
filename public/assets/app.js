@@ -104,7 +104,8 @@ function filterEpisodes(updateUrl = true) {
     const haystack = normalize([ep.title, ep.subtitle, ep.summary, ...ep.tags, site.categories.find((c) => c.id === ep.category)?.label || ''].join(' '));
     const matchesText = terms.every((word) => haystack.includes(word));
     const matchesCategory = selectedCategory === 'all' || ep.category === selectedCategory;
-    const matchesFormat = format.value === 'all' || (format.value === 'planned' && ep.status === 'planned') || (ep.status === 'published' && ((format.value === 'video' && ep.youtubeId) || (format.value === 'audio' && ep.audioUrl)));
+    const hasAudio = ep.audioUrl || Object.values(ep.platformLinks || {}).some(Boolean);
+    const matchesFormat = format.value === 'all' || (format.value === 'planned' && ep.status === 'planned') || (ep.status === 'published' && ((format.value === 'video' && ep.youtubeId) || (format.value === 'audio' && hasAudio)));
     const show = matchesText && matchesCategory && matchesFormat && (!onlySaved || bookmarks.has(ep.id));
     card.hidden = !show;
     if (show) visible++;
@@ -217,6 +218,7 @@ tabs.forEach((tab, index) => {
 });
 
 document.addEventListener('click', async (event) => {
+  if (event.target.closest('[data-show-audio]')) selectTab(document.getElementById('tab-audio'), true);
   const bookmark = event.target.closest('[data-bookmark]');
   if (bookmark) {
     const id = bookmark.dataset.bookmark;
