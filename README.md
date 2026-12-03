@@ -7,6 +7,7 @@
 - **سورس:** [iAlirezaaa/Podcast](https://github.com/iAlirezaaa/Podcast)
 - **خوراک صوتی:** [feed.xml](https://ialirezaaa.github.io/podcast/feed.xml)
 - **مرجع محتوا:** [CONTENT_GUIDE.fa.md](docs/CONTENT_GUIDE.fa.md)
+- **راهنمای لوگو، بنر و تصویرسازی:** [BRAND_GUIDE.fa.md](docs/BRAND_GUIDE.fa.md)
 
 ## ویرایش و انتشار، بدون اجرای محلی
 
