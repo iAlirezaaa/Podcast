@@ -1,14 +1,15 @@
 {
   "generator": "Built-in image_gen.imagegen",
   "created": "2026-11-29",
-  "notes": "Selected production imagery for the independent Nemche Masnooei podcast. Existing Hades logo was not edited. The definitive logo is nemche-mark-dark, a clean opaque charcoal-backed mark. Failed transparent variants were rejected and moved out of the repository. PNG originals are preserved; WebP versions are compressed derivatives. The generated cover original is 1254 square at docs/source-art/nemche-cover-original.png; the public cover is a standard noncreative Lanczos production export at 1600 square, opaque RGB PNG, to meet podcast artwork size requirements. No new image detail was generated during resampling.",
+  "scope": "Historical provenance for the November 29 website and RSS assets, not instructions for new production. Use docs/BRAND_GUIDE.fa.md and its original references for all new channel branding and episode art.",
+  "notes": "Selected production imagery for the independent Nemche Masnooei podcast. Existing Hades logo was not edited. The selected mark for that website release is nemche-mark-dark, a clean opaque charcoal-backed mark. Failed transparent variants were rejected and moved out of the repository. PNG originals are preserved; WebP versions are compressed derivatives. The generated cover original is 1254 square at docs/source-art/nemche-cover-original.png; the public cover is a standard noncreative Lanczos production export at 1600 square, opaque RGB PNG, to meet podcast artwork size requirements. No new image detail was generated during resampling.",
   "assets": [
     {
       "filename": "nemche-mark-dark.png",
       "web": "nemche-mark-dark.webp",
       "prompt": "Use case: logo-brand. A completely flat 2D logo of one abstract half-analogue-half-digital circular sound symbol, precisely centered on a perfectly flat solid charcoal #151517 square background. The left half of the circle is a solid warm bone #F1EDE5 semicircle. The right half consists of four separate flat solid vermilion #EF4B32 vertical equalizer bars, their bottom endpoints collectively following a circular arc and their top endpoints stepped to different heights. At least 30-pixel wide clean charcoal gaps between every red bar. All shapes visually fit in one compact circular silhouette. Generous background margin. Ultra-clean mathematically precise vector graphic finish, absolutely flat color fills, polished Swiss music label logo quality, no gradients, no textures, no paint, no hand-drawn edges, no jagged edges, no transparency, no shadow, no outline, no text, no letters, no mockup, no other graphic elements. This is a new independent podcast emblem, not an existing brand. Render as a sharp flat graphic, not as an object.",
       "status": "selected",
-      "role": "definitive production logo",
+      "role": "legacy website and media-kit mark",
       "background": "opaque charcoal"
     },
     {
