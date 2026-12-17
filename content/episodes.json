@@ -17,7 +17,9 @@
     "cover": "nimche-00.jpg",
     "coverAlt": "پرترهٔ علیرضا در کنار پرسش «هوش مصنوعی ابزاره یا همکار؟» روی زمینهٔ نفتی",
     "youtubeUrl": "https://youtu.be/R0r97US7fU4",
-    "platformLinks": {},
+    "platformLinks": {
+      "pocketCasts": "https://pocketcasts.com/podcast/%D9%86%DB%8C%D9%85%DA%86%D9%87-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/8f832310-dc94-013f-06e2-02ffe0ac0703/%D9%82%D8%B3%D9%85%D8%AA-%D8%B5%D9%81%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87-%DB%8C%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1/f765c713-4e73-4f17-bb1f-d4496625bfd5"
+    },
     "audioUrl": "https://ialirezaaa.github.io/podcast/assets/nimche-00.mp3",
     "audioBytes": 6317740,
     "audioMimeType": "audio/mpeg",
